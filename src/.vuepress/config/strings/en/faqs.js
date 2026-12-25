@@ -18,7 +18,7 @@ module.exports = {
   },
   {
     question: "Can I get a refund if I'm not satisfied?",
-    answer: "We currently don't offer refunds, but we provide a free trial. You can pay after you're satisfied with the trial."
+    answer: "Yes, within 14 days of buying on our website. Write to support@cleanclip.cc from the email you bought with. For App Store purchases, ask Apple. You can also try it for free first."
   },
   {
     question: "Is there an educational discount?",

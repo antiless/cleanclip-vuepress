@@ -18,7 +18,7 @@ module.exports = {
   },
   {
     question: "Môžem dostať refundáciu, ak nie som spokojný?",
-    answer: "V súčasnosti neponúkame refundácie, ale poskytujeme bezplatnú skúšobnú verziu. Môžete zaplatiť po tom, ako budete spokojní so skúšobnou verziou."
+    answer: "Áno, do 14 dní od nákupu na našom webe. Napíšte na support@cleanclip.cc z e-mailu, ktorým ste nakupovali. O vrátenie peňazí za nákup v App Store požiadajte Apple. Aplikáciu si môžete najprv vyskúšať zadarmo."
   },
   {
     question: "Existuje zľava pre študentov?",

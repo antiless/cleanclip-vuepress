@@ -18,7 +18,7 @@ module.exports = {
   },
   {
     question: "Kann ich eine Rückerstattung erhalten, wenn ich nicht zufrieden bin?",
-    answer: "Derzeit unterstützen wir das nicht. Wir bieten eine kostenlose Testversion an, Sie können nach zufriedenstellender Nutzung bezahlen."
+    answer: "Ja, innerhalb von 14 Tagen nach dem Kauf auf unserer Website. Schreiben Sie von der E-Mail-Adresse, mit der Sie gekauft haben, an support@cleanclip.cc. Käufe im App Store erstattet Apple. Sie können die App auch vorher kostenlos testen."
   },
   {
     question: "Gibt es einen Bildungsrabatt?",

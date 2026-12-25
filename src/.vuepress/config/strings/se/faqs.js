@@ -18,7 +18,7 @@ module.exports = {
   },
   {
     question: "Kan jag få en återbetalning om jag inte är nöjd?",
-    answer: "Vi erbjuder för närvarande inte återbetalningar, men vi tillhandahåller en gratis provperiod. Du kan betala efter att du är nöjd med provperioden."
+    answer: "Ja, inom 14 dagar från köpet på vår webbplats. Skriv till support@cleanclip.cc från e-postadressen du köpte med. För köp i App Store, kontakta Apple. Du kan också prova gratis först."
   },
   {
     question: "Finns det en utbildningsrabatt?",

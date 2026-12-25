@@ -18,7 +18,7 @@ module.exports = {
   },
   {
     question: "不满意是否可以退款？",
-    answer: "尚不支持，我们提供了免费试用，你可以在试用满意后再付款。"
+    answer: "可以。官网购买后 14 天内，用购买时的邮箱写信到 support@cleanclip.cc 就行。App Store 里买的，向 Apple 申请。也可以先免费试用，满意后再付款。"
   },
   {
     question: "有无教育优惠？",
