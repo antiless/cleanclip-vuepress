@@ -17,7 +17,7 @@ const i18nInfo = [
   },
   {
     path: '/gb/',
-    lang: 'gb',
+    lang: 'en-GB',
     lang_code: 'gb',
     isAI: true,
     label: "English (UK)",
@@ -41,7 +41,7 @@ const i18nInfo = [
   },
   {
     path: '/jp/',
-    lang: 'jp',
+    lang: 'ja',
     lang_code: 'jp',
     isAI: true,
     label: "日本語",
@@ -65,7 +65,7 @@ const i18nInfo = [
   },
   {
     path: '/se/',
-    lang: 'se',
+    lang: 'sv',
     lang_code: 'se',
     isAI: true,
     label: "Svenska",

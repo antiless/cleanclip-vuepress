@@ -3,7 +3,7 @@ const { getArticlesSidebar, getDeveloperSidebar, getDocsSidebar } = require('./s
 
 function getSidebar(t) {
   return {
-    [t.articles_path]: getArticlesSidebar(t.articles),
+    [t.articles_path]: getArticlesSidebar(t.articles, t.articles_path),
     [t.developer_path]: getDeveloperSidebar(t.developer_blog),
     [t.docs_path]: getDocsSidebar(
       startTitle = t.start_title,

@@ -1,0 +1,246 @@
+{
+ "": {
+  "en": [
+   "CleanClip: the clipboard manager for Mac and iPhone",
+   "See everything you copied on your Mac and iPhone, and paste it right at your cursor. Text, images and files, with search, lists and pasting one after another."
+  ],
+  "zh": [
+   "CleanClip：Mac 和 iPhone 上的剪贴板管理器",
+   "找回在 Mac 和 iPhone 上复制过的文字、图片和文件，在光标旁边直接选、直接贴。能搜索剪贴板历史，能分类，也能按顺序连着贴。"
+  ],
+  "jp": [
+   "CleanClip：MacとiPhoneのクリップボード履歴アプリ",
+   "MacとiPhoneでコピーしたテキスト、画像、ファイルを履歴に残し、カーソルのすぐそばから貼り付け。検索、リスト、続けて貼り付けにも対応。"
+  ],
+  "ko": [
+   "CleanClip: Mac과 iPhone용 클립보드 히스토리 앱",
+   "Mac과 iPhone에서 복사한 텍스트, 이미지, 파일을 기록해 두고 커서 바로 옆에서 붙여넣으세요. 검색, 목록, 연속 붙여넣기도 됩니다."
+  ],
+  "de": [
+   "CleanClip: Zwischenablage-Verlauf für Mac und iPhone",
+   "Sieh alles, was du auf Mac und iPhone kopiert hast, und setze es direkt am Cursor ein. Text, Bilder und Dateien, mit Suche, Listen und Einsetzen der Reihe nach."
+  ],
+  "se": [
+   "CleanClip: urklippshistorik för Mac och iPhone",
+   "Se allt du har kopierat på din Mac och iPhone och klistra in det direkt vid markören. Text, bilder och filer, med sökning, listor och inklistring i följd."
+  ],
+  "sk": [
+   "CleanClip: história schránky pre Mac a iPhone",
+   "Pozrite si všetko, čo ste skopírovali na Macu a iPhone, a vložte to priamo pri kurzore. Text, obrázky aj súbory, s vyhľadávaním, zoznamami a vkladaním po poradí."
+  ],
+  "ar": [
+   "CleanClip: سجل الحافظة لأجهزة Mac و iPhone",
+   "اعرض كل ما نسخته على Mac و iPhone والصقه مباشرة بجانب المؤشر. نصوص وصور وملفات، مع البحث والقوائم واللصق بالتتابع."
+  ]
+ },
+ "download.html": {
+  "en": [
+   "Download CleanClip for Mac",
+   "Download CleanClip, the clipboard manager for Mac. Requires macOS 12 or later. The iPhone and iPad version is on the App Store."
+  ],
+  "zh": [
+   "下载 CleanClip Mac 版",
+   "下载 Mac 剪贴板管理器 CleanClip，需要 macOS 12 或更新。iPhone 和 iPad 版在 App Store。"
+  ],
+  "jp": [
+   "Mac版CleanClipのダウンロード",
+   "Macのクリップボード管理アプリCleanClipをダウンロード。macOS 12以降に対応。iPhoneとiPad版はApp Storeから。"
+  ],
+  "ko": [
+   "Mac용 CleanClip 다운로드",
+   "Mac 클립보드 앱 CleanClip을 다운로드하세요. macOS 12 이상이 필요합니다. iPhone과 iPad 버전은 App Store에 있습니다."
+  ],
+  "de": [
+   "CleanClip für Mac laden",
+   "CleanClip laden, den Clipboard Manager für den Mac. Ab macOS 12. Die Version für iPhone und iPad gibt es im App Store."
+  ],
+  "se": [
+   "Ladda ner CleanClip för Mac",
+   "Ladda ner CleanClip, urklippshanteraren för Mac. Kräver macOS 12 eller senare. Versionen för iPhone och iPad finns i App Store."
+  ],
+  "sk": [
+   "Stiahnuť CleanClip pre Mac",
+   "Stiahnite si CleanClip, správcu schránky pre Mac. Vyžaduje macOS 12 alebo novší. Verzia pre iPhone a iPad je v App Store."
+  ],
+  "ar": [
+   "تنزيل CleanClip لأجهزة Mac",
+   "نزّل CleanClip، مدير الحافظة لأجهزة Mac. يتطلب macOS 12 أو أحدث. نسخة iPhone و iPad متوفرة في App Store."
+  ]
+ },
+ "students.html": {
+  "en": [
+   "CleanClip student discount",
+   "Students and teachers can apply for a discount on CleanClip, the clipboard manager for Mac and iPhone."
+  ],
+  "zh": [
+   "CleanClip 学生优惠",
+   "学生和老师可以申请 CleanClip 优惠。CleanClip 是 Mac 和 iPhone 上的剪贴板管理器。"
+  ],
+  "jp": [
+   "CleanClipの学生割引",
+   "学生と教員の方は、MacとiPhoneのクリップボード管理アプリCleanClipの割引を申請できます。"
+  ],
+  "ko": [
+   "CleanClip 학생 할인",
+   "학생과 교사는 Mac과 iPhone용 클립보드 앱 CleanClip의 할인을 신청할 수 있습니다."
+  ],
+  "de": [
+   "CleanClip-Rabatt für Studierende",
+   "Studierende und Lehrkräfte können einen Rabatt auf CleanClip beantragen, den Clipboard Manager für Mac und iPhone."
+  ],
+  "se": [
+   "Studentrabatt på CleanClip",
+   "Studenter och lärare kan ansöka om rabatt på CleanClip, urklippshanteraren för Mac och iPhone."
+  ],
+  "sk": [
+   "Študentská zľava na CleanClip",
+   "Študenti a učitelia môžu požiadať o zľavu na CleanClip, správcu schránky pre Mac a iPhone."
+  ],
+  "ar": [
+   "خصم الطلاب على CleanClip",
+   "يمكن للطلاب والمعلمين طلب خصم على CleanClip، مدير الحافظة لأجهزة Mac و iPhone."
+  ]
+ },
+ "docs/terms-of-service.html": {
+  "en": [
+   "Terms of Service · CleanClip",
+   "The terms for using CleanClip and buying a license."
+  ]
+ },
+ "discounts.html": {
+  "en": [
+   "Special offers · CleanClip",
+   "Discounts for students, people switching from another clipboard manager, open source contributors and people in war zones."
+  ],
+  "zh": [
+   "优惠 · CleanClip",
+   "学生、同类软件的用户、开源贡献者和战争地区的用户，可以申请优惠。"
+  ],
+  "jp": [
+   "割引 · CleanClip",
+   "学生、同種のアプリからの乗り換え、オープンソースの貢献者、戦争地域にお住まいの方は、割引を受けられます。"
+  ],
+  "ko": [
+   "할인 · CleanClip",
+   "학생, 비슷한 앱에서 옮겨 오는 분, 오픈 소스 기여자, 전쟁 지역에 계신 분은 할인을 받을 수 있습니다."
+  ],
+  "de": [
+   "Rabatte · CleanClip",
+   "Rabatte für Studierende, beim Wechsel von einer ähnlichen App, für Open-Source-Mitwirkende und für Menschen in Kriegsgebieten."
+  ],
+  "se": [
+   "Rabatter · CleanClip",
+   "Rabatt för studenter, för dig som byter från en liknande app och för dig som bidrar till öppen källkod."
+  ],
+  "sk": [
+   "Zľavy · CleanClip",
+   "Zľavy pre študentov, pri prechode z podobnej aplikácie a pre prispievateľov do open source."
+  ],
+  "ar": [
+   "الخصومات · CleanClip",
+   "خصومات للطلاب، ولمن ينتقل من تطبيق مشابه، وللمساهمين في البرمجيات مفتوحة المصدر."
+  ]
+ },
+ "pages/a-cheaper-more-systematic-alternative-to-paste.html": {
+  "en": [
+   "CleanClip vs Paste · CleanClip",
+   "Both keep what you copy on Mac, iPhone and iPad. How they differ in price, workflow and features."
+  ],
+  "zh": [
+   "CleanClip 和 Paste 对比 · CleanClip",
+   "两款都能在 Mac、iPhone 和 iPad 上保存复制过的内容。价格、用法和功能有什么不一样。"
+  ],
+  "jp": [
+   "CleanClipとPasteの比較 · CleanClip",
+   "どちらもMac、iPhone、iPadでコピー履歴を残せます。価格、使い方、機能の違いをまとめました。"
+  ],
+  "ko": [
+   "CleanClip과 Paste 비교 · CleanClip",
+   "둘 다 Mac, iPhone, iPad에서 복사 기록을 보관합니다. 가격, 사용법, 기능이 어떻게 다른지 정리했습니다."
+  ],
+  "de": [
+   "CleanClip und Paste im Vergleich · CleanClip",
+   "Beide merken sich, was du auf Mac, iPhone und iPad kopierst. So unterscheiden sie sich bei Preis, Bedienung und Funktionen."
+  ],
+  "se": [
+   "CleanClip och Paste: en jämförelse",
+   "Båda sparar det du kopierar på Mac, iPhone och iPad. Så skiljer de sig i pris, arbetssätt och funktioner."
+  ],
+  "sk": [
+   "CleanClip a Paste: porovnanie",
+   "Obe aplikácie ukladajú, čo skopírujete na Macu, iPhone a iPade. Čím sa líšia v cene, používaní a funkciách."
+  ],
+  "ar": [
+   "مقارنة بين CleanClip و Paste",
+   "كلاهما يحفظ ما تنسخه على Mac و iPhone و iPad. إليك الفرق في السعر وطريقة الاستخدام والميزات."
+  ]
+ },
+ "pages/a-feature-rich-alternative-to-maccy.html": {
+  "en": [
+   "CleanClip vs Maccy · CleanClip",
+   "Maccy is open source, light, and does one job. When it is enough, and when CleanClip is worth it."
+  ],
+  "zh": [
+   "CleanClip 和 Maccy 对比 · CleanClip",
+   "Maccy 开源、轻巧，只做复制历史。什么时候用它就够，什么时候该换 CleanClip。"
+  ],
+  "jp": [
+   "CleanClipとMaccyの比較 · CleanClip",
+   "Maccyはオープンソースで軽く、機能は1つ。Maccyで足りる場合と、CleanClipが向いている場合を整理しました。"
+  ],
+  "ko": [
+   "CleanClip과 Maccy 비교 · CleanClip",
+   "Maccy는 오픈 소스이고 가벼우며 한 가지만 합니다. Maccy로 충분한 경우와 CleanClip이 맞는 경우를 정리했습니다."
+  ],
+  "de": [
+   "Maccy-Alternative: CleanClip und Maccy im Vergleich",
+   "Maccy ist Open Source, schlank und kann eine Sache. Wann das reicht und wann sich CleanClip lohnt."
+  ],
+  "se": [
+   "CleanClip och Maccy: en jämförelse",
+   "Maccy är öppen källkod, lätt och gör en sak. När det räcker, och när CleanClip passar bättre."
+  ],
+  "sk": [
+   "CleanClip a Maccy: porovnanie",
+   "Maccy je open source, ľahká aplikácia na jednu vec. Kedy stačí a kedy sa oplatí CleanClip."
+  ],
+  "ar": [
+   "مقارنة بين CleanClip و Maccy",
+   "تطبيق Maccy مفتوح المصدر وخفيف ويؤدي مهمة واحدة. متى يكفيك، ومتى يكون CleanClip أنسب."
+  ]
+ },
+ "pages/a-more-powerful-system-level-alternative-to-pastepal.html": {
+  "en": [
+   "CleanClip vs PastePal · CleanClip",
+   "Both are a one-time purchase for Mac, iPhone and iPad. The difference is how you reach and paste your clips."
+  ],
+  "zh": [
+   "CleanClip 和 PastePal 对比 · CleanClip",
+   "两款都是一次付费，也都支持 Mac、iPhone 和 iPad。差别在怎么取、怎么连着贴。"
+  ],
+  "jp": [
+   "CleanClipとPastePalの比較 · CleanClip",
+   "どちらもMac、iPhone、iPadで使える買い切りアプリ。取り出し方と続けて貼る方法が違います。"
+  ],
+  "ko": [
+   "CleanClip과 PastePal 비교 · CleanClip",
+   "둘 다 Mac, iPhone, iPad용 한 번 결제 앱입니다. 꺼내 쓰는 방법과 연달아 붙여넣는 방법이 다릅니다."
+  ],
+  "de": [
+   "CleanClip und PastePal im Vergleich · CleanClip",
+   "Beide kaufst du einmal für Mac, iPhone und iPad. Der Unterschied liegt darin, wie du an deine Einträge kommst und sie einsetzt."
+  ],
+  "se": [
+   "CleanClip och PastePal: en jämförelse",
+   "Båda köps en gång för Mac, iPhone och iPad. Skillnaden är hur du hämtar och klistrar in det du kopierat."
+  ],
+  "sk": [
+   "CleanClip a PastePal: porovnanie",
+   "Obe kúpite raz pre Mac, iPhone a iPad. Rozdiel je v tom, ako sa k položkám dostanete a ako ich vkladáte."
+  ],
+  "ar": [
+   "مقارنة بين CleanClip و PastePal",
+   "كلاهما بدفعة واحدة على Mac و iPhone و iPad. الفرق في طريقة الوصول إلى ما نسخته ولصقه."
+  ]
+ }
+}

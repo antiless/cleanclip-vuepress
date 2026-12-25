@@ -2,48 +2,15 @@
 <html lang="{{ lang }}">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ title }}</title>
-    <meta name="description" content="{{ description }}">
     <meta name="generator" content="VuePress {{ version }}">
     {{{ userHeadTags }}}
     {{{ pageMeta }}}
+    {{{ canonicalLink }}}
+    <!--seo-->
     {{{ renderResourceHints() }}}
     {{{ renderStyles() }}}
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org/",
-        "@type": "WebPage",
-        "name": "CleanClip - Clipboard Manager for macOS. Save your copies, save your time, boost your productivity.",
-        "description": "The cleanest Clipboard Manager on macOS. Auto save copies, easy management, find in seconds. Simple, but powerful. CleanClip not only protects your valuable content from being lost, but also provides powerful content filtering, bookmarking, and organizing capabilities. It permeates every aspect of your Mac usage.",
-        "hasPart": [
-          {
-            "@type": "WebPageElement",
-            "name": "Download for macOS",
-            "description": "Quick download and try it out.",
-            "url": "https://cleanclip.cc/download"
-          },
-          {
-            "@type": "WebPageElement",
-            "name": "Pricing",
-            "description": "Based on your usage, different pricing plans are available.",
-            "url": "https://cleanclip.cc/pricing"
-          },
-          {
-            "@type": "WebPageElement",
-            "name": "Discounts",
-            "description": "Educational discount, competitor user discount, open source contributor discount.",
-            "url": "https://cleanclip.cc/discounts"
-          },
-          {
-            "@type": "WebPageElement",
-            "name": "Affiliate",
-            "description": "Earn 25% on each eligible sale!",
-            "url": "https://cleanclip.cc/affiliate"
-          }
-        ]
-      }
-    </script>
   </head>
   <body>
     <!--vue-ssr-outlet-->

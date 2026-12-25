@@ -1,132 +1,63 @@
 ---
 canonicalUrl: 'https://cleanclip.cc/gb/articles/how-to-view-clipboard-history-on-mac'
 discuss: false
+metaTitle: "How to View Clipboard History on Mac"
+description: "On macOS 26 or later, press Command-Space, then Command-4 to see what you copied. Plus what to do on older Macs, how to turn it on, clear it and keep it for longer."
+updated: '2026-12-25'
 ---
 
-# How to View Clipboard History on Mac
+# How to view clipboard history on Mac
 
-> To view clipboard history on Mac:
->
->   1. Download and install **CleanClip**.
->   2. Launch it and let it run in the background.
->   3. Press **Command + ;** to view clipboard history.
->   4. Scroll and select any copied item.
->   5. Use the search bar to find specific items.
+*Updated December 25, 2026*
 
-> All methods in this article have been tested on MacBook Pro M3 and Air M2 to ensure reliability.
+**On macOS 26 Tahoe or later**, press <kbd>⌘</kbd><kbd>Space</kbd> to open Spotlight, then <kbd>⌘</kbd><kbd>4</kbd>. The first time, your Mac asks whether to turn on clipboard history. Click Allow, and everything you copy from then on shows up there for up to 7 days.
 
-We use copy and paste every day, but losing certain content from the clipboard can be frustrating. In this article, you'll learn how to use third-party tools to view clipboard history on Mac, allowing you to manage it more effectively.
+**On macOS 15 or earlier**, there is no built-in history. You can only see the last thing you copied: in Finder, choose **Edit → Show Clipboard**. To go back further you need a clipboard manager.
 
-## Why Mac Doesn't Have Native Clipboard History Viewing
+## See your clipboard history in Spotlight
 
-**On Mac, you cannot natively view clipboard history** because macOS only retains the most recently copied item. Each time you copy new content, it replaces the previous content. Apple keeps this feature simple for ease of use and to reduce security risks.
+1. Press <kbd>⌘</kbd><kbd>Space</kbd> to open Spotlight.
+2. Press <kbd>⌘</kbd><kbd>4</kbd>, or move the pointer over the search field and click the clipboard button on the right.
+3. If you are asked, click Allow.
+4. Type to search, or scroll through the list.
+5. Select an item and press <kbd>⌘</kbd><kbd>C</kbd>, or click the copy button next to it. Then go where you need it and press <kbd>⌘</kbd><kbd>V</kbd>.
 
-Unlike Windows, macOS doesn't have a built-in clipboard history manager. To view and manage multiple copied items, you need third-party tools like **CleanClip**, which allow you to efficiently store, search, and organize your clipboard history.
+## Change how long it is kept, or turn it off
 
-## How to Use Third-Party Tools to View Clipboard History
+Open **System Settings → Spotlight** and find **Results from Clipboard**. You can keep items for 30 minutes, 8 hours or 7 days, or turn the feature off. **Clear Clipboard History** in the same place removes everything.
 
-Here's a step-by-step guide on using third-party tools to view clipboard history:
+## Can I get back something I copied before?
 
-**Warning**: Clipboard managers store all the data you copy, including sensitive information. Unless you clear the history afterwards, avoid copying passwords, bank details, or other confidential data, or set up exclusions in the settings.
+Only if something was recording at the time. Before you turned on clipboard history, macOS kept just one item, and each new copy replaced it. No app can bring back copies made before it was installed, so it is worth turning one on now.
 
-### 1. CleanClip
+## When Spotlight is enough, and when it is not
 
-**[CleanClip](https://cleanclip.cc)** is a powerful Mac clipboard manager that can easily store and manage an unlimited number of clipboard items. Here are the steps to view clipboard history using CleanClip:
+| | Spotlight | A clipboard manager such as CleanClip |
+|---|---|---|
+| Works on | macOS 26 or later | macOS 12 or later |
+| Keeps items for | 7 days at most | As long as you choose |
+| Where it opens | Middle of the screen | Next to your cursor |
+| Pasting | Copy it, go back, paste | Press a number and it is pasted |
+| Several items in a row | One at a time | Copy them all, then keep pressing <kbd>⌘</kbd><kbd>V</kbd> |
+| Keep things you reuse | No | Lists, with names you choose |
+| On iPhone and iPad | No | The same history, through your own iCloud |
 
-1. Download and install CleanClip from the [CleanClip official website](https://cleanclip.cc)/Mac App Store/brew.
-![](/images/download_cleanclip.png)
+If you only look something up now and then, Spotlight does the job. If you reuse addresses, replies, code or images every day, a clipboard manager saves a lot of trips between windows. [CleanClip](/gb/) is free to try, and we compare [the main clipboard managers for Mac](/gb/articles/best-clipboard-managers-mac-2024.html) separately.
 
-2. Launch CleanClip and let it run in the background.
+## FAQ
 
-3. Use the default shortcut Command + ; to open the CleanClip quick menu.
+### What is the shortcut for clipboard history on Mac?
+<kbd>⌘</kbd><kbd>Space</kbd>, then <kbd>⌘</kbd><kbd>4</kbd>, on macOS 26 or later. There is no single shortcut like Windows + V. In a clipboard manager you can set one yourself.
 
-4. In the main interface, you can see a list of recently copied items, sorted in reverse chronological order.
-![](/images/mac_clipboard_manager_cleanclip_copied_lists.png)
+### Why is my clipboard history empty?
+It may be off, or the items may have expired. Check **Results from Clipboard** in **System Settings → Spotlight**. Anything you copied before turning it on is not there.
 
-5. Use the search bar to quickly find specific items. You can search for keywords, file types, etc.
+### Does clipboard history save passwords?
+Password managers can mark a copied password as hidden so that other apps leave it out. A password copied from a note or a web page looks like any other text, so remove it from the list, or clear the history.
 
-6. Click any item to preview its content. Double-click or press Enter to paste it into the current application. You can also drag the preview to pin it to the desktop.
-![](/images/cleanclip_preview.png)
+### Can I see clipboard history on iPhone?
+iOS has no built-in list. An app can keep what you copy, as long as you open it or use its keyboard. With [CleanClip](/gb/download.html) and iCloud sync on, what you copy on your Mac is in the keyboard on your iPhone.
 
-7. Use aliases and grouping features to categorize and organize important items for easy future retrieval.
+---
 
-8. In settings, you can:
-   - Customize shortcuts
-   - Adjust the number of saved history records
-   - Customize various UI and functionality options
-
-9. Use smart folders to automatically categorize different types of content, such as text, images, links, etc.
-
-10. Enable privacy mode to prevent certain sensitive content from being recorded in history.
-
-![](/images/blogs/theme.png)
-
-### 2. Native Clipboard Functions
-
-Although Mac doesn't have built-in clipboard history functionality, it does offer some basic clipboard management options. Here's how to use Mac's native clipboard functions:
-
-1. Copy content: Select the content you want to copy, then press Command + C or right-click and select "Copy".
-
-2. Paste content: Place the cursor where you want to paste, then press Command + V or right-click and select "Paste".
-
-3. Cut content: Select the content you want to cut, then press Command + X or right-click and select "Cut".
-
-4. View current clipboard content:
-   - Open any text editor (such as TextEdit)
-   - Create a new document
-   - Press Command + V to paste the clipboard content
-
-5. Use Universal Clipboard: If you have multiple Apple devices, you can copy content on one device and paste it on another. Ensure all devices are logged into the same iCloud account and have Wi-Fi and Bluetooth enabled.
-
-### 3. Unclutter
-
-Unclutter integrates clipboard history, file management, quick notes, and other features:
-
-1. **[Download](https://apps.apple.com/us/app/unclutter/id577085396?mt=12)** and install Unclutter.
-
-![installing unclutter app from setapp](/images/clipboard_manager_unclutter_download.png)
-
-2. To access Unclutter, move your mouse to the top of the screen and slide down.
-
-3. View clipboard history in the clipboard section of the Unclutter panel.
-
-![](/images/unclutter%20clipboard%20history.png)
-
-4. Click any copied item in the clipboard history to paste it.
-5. Drag files into the Unclutter drawer for easy access without cluttering your desktop.
-6. Use the notes section to jot down ideas or reminders.
-7. Customize settings for clipboard, file history, and gesture controls in preferences.
-8. Enable cloud sync to synchronize clipboard history, files, and notes across devices.
-
-## What is Universal Clipboard on Mac?
-
-Universal Clipboard is a feature that allows you to copy content on one Apple device and seamlessly paste it on another. As part of Apple's Continuity suite, this feature works across Mac, iPhone, iPad, and iPod touch.
-
-**How it works**
-
-When enabled, you can copy text, images, photos, videos, and files on one device and paste them on another device within a short time. For example, you can copy a link on your iPhone and then paste it directly into a document on your Mac without any extra steps.
-
-#### **Requirements**
-
-1. **Handoff**: Must be enabled on all devices.
-2. **Devices**: Supported Macs (macOS Sierra or later) and iOS devices (iOS 10 or later).
-3. **Same Apple ID**: All devices must be logged in with the same Apple ID.
-4. **Wi-Fi and Bluetooth**: Both must be enabled, and devices should be in close proximity.
-
-## Frequently Asked Questions
-
-### What is clipboard history on Mac?
-
-Clipboard history on Mac is a feature that allows you to access previously copied or cut items. This feature is very convenient when you need to repeatedly copy and paste multiple items, saving you time and effort.
-
-### Can I access clipboard history on other Apple devices?
-
-You cannot access clipboard history on other Apple devices. However, if you have multiple Apple devices, you can use Universal Clipboard to copy and paste items between devices. To use Universal Clipboard, make sure your devices are logged into the same iCloud account and have Wi-Fi and Bluetooth enabled.
-
-### Is there a way to recover items deleted from clipboard history?
-
-No, you cannot recover items deleted from Mac clipboard history. Please carefully check items before deleting to avoid accidentally removing important content.
-
-### Can I customize keyboard shortcuts for clipboard history?
-
-Yes, you can customize shortcuts in the settings.
+**Copy everything once. Paste it where you need it.** [Download CleanClip](/gb/download.html)

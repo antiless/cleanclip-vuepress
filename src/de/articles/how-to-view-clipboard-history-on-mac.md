@@ -1,132 +1,63 @@
 ---
 canonicalUrl: 'https://cleanclip.cc/de/articles/how-to-view-clipboard-history-on-mac'
 discuss: false
+metaTitle: "Zwischenablage-Verlauf am Mac anzeigen"
+description: "Ab macOS 26 öffnest du den Verlauf der Zwischenablage mit Command-Leertaste und dann Command-4. Dazu: ältere Macs, einschalten, löschen und länger aufbewahren."
+updated: '2026-12-25'
 ---
 
-# So sehen Sie die Zwischenablage-Historie auf einem Mac an
+# Zwischenablage-Verlauf am Mac anzeigen
 
-> Um die Zwischenablage-Historie auf einem Mac anzuzeigen:
->
->   1. Laden Sie **CleanClip** herunter und installieren Sie es.
->   2. Starten Sie es und lassen Sie es im Hintergrund laufen.
->   3. Drücken Sie **Command + ;** um die Zwischenablage-Historie anzuzeigen.
->   4. Scrollen Sie und wählen Sie einen beliebigen kopierten Eintrag aus.
->   5. Verwenden Sie die Suchleiste, um einen bestimmten Eintrag zu finden.
+*Aktualisiert am 25. Dezember 2026*
 
-> Alle Methoden in diesem Artikel wurden auf einem MacBook Pro M3 und einem MacBook Air M2 getestet, um die Verwendbarkeit sicherzustellen.
+**Ab macOS 26 Tahoe** drückst du <kbd>⌘</kbd><kbd>Leertaste</kbd> für Spotlight und dann <kbd>⌘</kbd><kbd>4</kbd>. Beim ersten Mal fragt der Mac, ob er den Verlauf der Zwischenablage nutzen darf. Klicke auf „Erlauben“. Alles, was du danach kopierst, bleibt dort bis zu 7 Tage.
 
-Wir verwenden täglich Kopieren und Einfügen, aber es kann frustrierend sein, wenn man etwas aus der Zwischenablage verliert. In diesem Artikel lernen Sie, wie Sie mit Tools von Drittanbietern die Zwischenablage-Historie auf einem Mac einsehen können, um sie effektiver zu verwalten.
+**Bis macOS 15** gibt es keinen eingebauten Verlauf. Du siehst nur, was du zuletzt kopiert hast: Wähle im Finder **Bearbeiten → Zwischenablage einblenden**. Für alles davor brauchst du einen Clipboard Manager.
 
-## Warum kann man die Zwischenablage-Historie auf dem Mac nicht nativ anzeigen?
+## Den Verlauf in Spotlight öffnen
 
-**Auf einem Mac können Sie die Zwischenablage-Historie nicht nativ anzeigen**, da macOS nur das zuletzt kopierte Element speichert. Bei jedem neuen Kopiervorgang wird der vorherige Inhalt überschrieben. Apple hält diese Funktion einfach, um die Benutzerfreundlichkeit zu verbessern und Sicherheitsrisiken zu minimieren.
+1. Drücke <kbd>⌘</kbd><kbd>Leertaste</kbd>, um Spotlight zu öffnen.
+2. Drücke <kbd>⌘</kbd><kbd>4</kbd>. Oder bewege den Zeiger auf das Suchfeld und klicke rechts auf die Taste für die Zwischenablage.
+3. Wirst du gefragt, klicke auf „Erlauben“.
+4. Tippe, um zu suchen, oder scrolle durch die Liste.
+5. Wähle einen Eintrag und drücke <kbd>⌘</kbd><kbd>C</kbd>, oder klicke daneben auf die Kopiertaste. Setze ihn dann mit <kbd>⌘</kbd><kbd>V</kbd> an der gewünschten Stelle ein.
 
-Im Gegensatz zu Windows hat macOS keinen integrierten Zwischenablage-Historienmanager. Um mehrere kopierte Elemente anzuzeigen und zu verwalten, benötigen Sie ein Drittanbieter-Tool wie **CleanClip**, das Ihnen ermöglicht, Ihre Zwischenablage-Historie effizient zu speichern, zu durchsuchen und zu organisieren.
+## Dauer ändern oder ausschalten
 
-## So verwenden Sie ein Drittanbieter-Tool, um die Zwischenablage-Historie anzuzeigen
+Öffne **Systemeinstellungen → Spotlight** und suche **Ergebnisse aus Zwischenablage**. Einträge bleiben 30 Minuten, 8 Stunden oder 7 Tage, und du kannst die Funktion ausschalten. **Zwischenablageverlauf löschen** entfernt alles auf einmal.
 
-Hier sind die Schritte, um die Zwischenablage-Historie mit einem Drittanbieter-Tool anzuzeigen:
+## Kann ich früher Kopiertes wiederherstellen?
 
-**Warnung**: Zwischenablage-Manager speichern alle Daten, die Sie kopiert haben, einschließlich sensibler Informationen. Vermeiden Sie es, Passwörter, Bankdetails oder andere vertrauliche Daten zu kopieren, es sei denn, Sie löschen die Historie später oder konfigurieren die Einstellungen so, dass diese Informationen nicht gespeichert werden.
+Nur, wenn es damals aufgezeichnet wurde. Bevor du den Verlauf einschaltest, merkt sich der Mac nur einen Eintrag, und jede neue Kopie ersetzt ihn. Keine App holt zurück, was du vor ihrer Installation kopiert hast. Es lohnt sich also, den Verlauf jetzt einzuschalten.
 
-### 1. CleanClip
+## Wann Spotlight reicht und wann nicht
 
-**[CleanClip](https://cleanclip.cc)** ist ein leistungsstarker Zwischenablage-Manager für den Mac, der Ihnen das Speichern und Verwalten einer unbegrenzten Anzahl von Zwischenablageelementen erleichtert. Hier sind die Schritte zur Anzeige der Zwischenablage-Historie mit CleanClip:
+| | Spotlight | Clipboard Manager wie CleanClip |
+|---|---|---|
+| Läuft ab | macOS 26 | macOS 12 |
+| Aufbewahrung | Höchstens 7 Tage | So lange du willst |
+| Öffnet sich | In der Bildschirmmitte | Neben dem Cursor |
+| Einsetzen | Kopieren, zurückwechseln, einsetzen | Eine Zahl drücken |
+| Mehreres nacheinander | Einzeln | Alles kopieren, dann mehrmals <kbd>⌘</kbd><kbd>V</kbd> |
+| Was du oft brauchst | Lässt sich nicht aufheben | In Listen, mit eigenen Namen |
+| iPhone und iPad | Nein | Derselbe Verlauf über deine iCloud |
 
-1. Laden Sie **CleanClip** von der [CleanClip-Website](https://cleanclip.cc)/Mac App Store/brew herunter und installieren Sie es.
-![](/images/download_cleanclip.png)
+Suchst du nur ab und zu etwas, reicht Spotlight. Brauchst du täglich Adressen, Standardantworten, Code oder Bilder, spart dir ein Clipboard Manager viele Fensterwechsel. [CleanClip](/de/) kannst du kostenlos testen. Die Unterschiede zu anderen Apps zeigt unser [Vergleich der Clipboard Manager für den Mac](/de/articles/best-clipboard-managers-mac-2024.html).
 
-2. Starten Sie CleanClip und lassen Sie es im Hintergrund laufen.
+## Häufige Fragen
 
-3. Verwenden Sie die Standard-Tastenkombination Command + ; um das CleanClip-Vorschaumenü zu öffnen.
+### Wie lautet das Tastenkürzel für den Zwischenablage-Verlauf?
+Ab macOS 26: <kbd>⌘</kbd><kbd>Leertaste</kbd>, dann <kbd>⌘</kbd><kbd>4</kbd>. Ein einzelnes Kürzel wie Windows + V gibt es nicht. In einem Clipboard Manager legst du selbst eins fest.
 
-4. Im Hauptfenster sehen Sie eine Liste der zuletzt kopierten Elemente, die in umgekehrter chronologischer Reihenfolge angezeigt wird.
-![](/images/mac_clipboard_manager_cleanclip_copied_lists.png)
+### Warum ist mein Verlauf leer?
+Vielleicht ist er ausgeschaltet, oder die Einträge sind abgelaufen. Sieh unter **Systemeinstellungen → Spotlight** bei **Ergebnisse aus Zwischenablage** nach. Was du vor dem Einschalten kopiert hast, taucht nicht auf.
 
-5. Verwenden Sie die Suchleiste, um schnell einen bestimmten Eintrag zu finden. Sie können nach Schlüsselwörtern, Dateitypen usw. suchen.
+### Werden auch Passwörter gespeichert?
+Passwortmanager können ein kopiertes Passwort als verborgen markieren, damit andere Apps es auslassen. Ein Passwort aus einer Notiz oder Webseite sieht aus wie normaler Text. Lösche es aus der Liste oder leere den Verlauf.
 
-6. Klicken Sie auf einen Eintrag, um den Inhalt in der Vorschau anzuzeigen. Doppelklicken Sie oder drücken Sie die Eingabetaste, um ihn in die aktuelle Anwendung einzufügen. Sie können die Vorschau auch ziehen, um sie auf dem Desktop zu fixieren.
-![](/images/cleanclip_preview.png)
+### Gibt es den Verlauf auch auf dem iPhone?
+iOS hat keine eingebaute Liste. Eine App kann Kopiertes aufheben, wenn du sie öffnest oder ihre Tastatur nutzt. Mit [CleanClip](/de/download.html) und eingeschaltetem iCloud-Sync steht in der iPhone-Tastatur auch, was du am Mac kopiert hast.
 
-7. Verwenden Sie Aliasnamen und Gruppenfunktionen, um wichtige Elemente zu kategorisieren und zu organisieren, damit Sie sie später leichter finden.
+---
 
-8. In den Einstellungen können Sie:
-   - Hotkeys anpassen
-   - Die Anzahl der gespeicherten Historieneinträge anpassen
-   - Verschiedene UI- und Funktionalitäten anpassen
-
-9. Nutzen Sie die Funktion für intelligente Ordner, um verschiedene Typen von Inhalten wie Text, Bilder, Links usw. automatisch zu kategorisieren.
-
-10. Aktivieren Sie den Datenschutzmodus, um zu verhindern, dass bestimmte sensible Inhalte in der Historie gespeichert werden.
-
-![](/images/blogs/theme.png)
-
-### 2. Eingebaute Zwischenablage-Funktion
-
-Obwohl der Mac keine integrierte Zwischenablage-Historie hat, bietet er einige grundlegende Optionen zur Verwaltung der Zwischenablage. Hier erfahren Sie, wie Sie die native Zwischenablage-Funktion des Macs nutzen:
-
-1. Inhalte kopieren: Wählen Sie den zu kopierenden Inhalt aus und drücken Sie Command + C oder klicken Sie mit der rechten Maustaste und wählen Sie "Kopieren".
-
-2. Inhalte einfügen: Setzen Sie den Cursor an die Stelle, an der Sie den Inhalt einfügen möchten, und drücken Sie Command + V oder klicken Sie mit der rechten Maustaste und wählen Sie "Einfügen".
-
-3. Inhalte ausschneiden: Wählen Sie den auszuschneidenden Inhalt aus und drücken Sie Command + X oder klicken Sie mit der rechten Maustaste und wählen Sie "Ausschneiden".
-
-4. Aktuellen Inhalt der Zwischenablage anzeigen:
-   - Öffnen Sie einen beliebigen Texteditor (z.B. TextEdit).
-   - Erstellen Sie ein neues Dokument.
-   - Drücken Sie Command + V, um den Inhalt der Zwischenablage einzufügen.
-
-5. Verwenden Sie die Universal Zwischenablage: Wenn Sie mehrere Apple-Geräte haben, können Sie auf einem Gerät Inhalte kopieren und sie dann auf einem anderen Gerät einfügen. Stellen Sie sicher, dass alle Geräte mit demselben iCloud-Konto angemeldet sind und Wi-Fi und Bluetooth aktiviert sind.
-
-### 3. Unclutter
-
-Unclutter integriert die Zwischenablage-Historie, Dateiverwaltung, schnelle Notizen und mehr:
-
-1. **[Laden Sie Unclutter herunter](https://apps.apple.com/us/app/unclutter/id577085396?mt=12)** und installieren Sie es.
-
-![Installing Unclutter App from Setapp](/images/clipboard_manager_unclutter_download.png)
-
-2. Um auf Unclutter zuzugreifen, bewegen Sie die Maus an den oberen Bildschirmrand und ziehen Sie nach unten.
-
-3. Sehen Sie sich im Unclutter-Panel die Zwischenablage-Historie an.
-
-![](/images/unclutter%20clipboard%20history.png)
-
-4. Klicken Sie auf einen beliebigen kopierten Eintrag in der Zwischenablage-Historie, um ihn einzufügen.
-5. Ziehen Sie Dateien in die Unclutter-Schublade, um sie bequem zu verwenden, ohne den Desktop zu überladen.
-6. Nutzen Sie den Notizenteil, um Gedanken oder Erinnerungen festzuhalten.
-7. Passen Sie die Einstellungen für Zwischenablage, Dateihistorie und Gestensteuerung im Präferenzbereich an.
-8. Aktivieren Sie die Cloud-Synchronisierung, um Zwischenablage-Historie, Dateien und Notizen zwischen Geräten zu synchronisieren.
-
-## Was ist die Universal Zwischenablage auf dem Mac?
-
-Die Universal-Zwischenablage ist eine Funktion, die es Ihnen ermöglicht, Inhalte auf einem Apple-Gerät zu kopieren und auf einem anderen Gerät nahtlos einzufügen. Als Teil des Apple Continuity-Systems funktioniert diese Funktion auf Mac, iPhone, iPad und iPod touch.
-
-**Funktionsweise**
-
-Nach der Aktivierung können Sie Text, Bilder, Fotos, Videos und Dateien auf einem Gerät kopieren und innerhalb kurzer Zeit auf einem anderen Gerät einfügen. Zum Beispiel können Sie einen Link auf Ihrem iPhone kopieren und ihn direkt in ein Dokument auf Ihrem Mac einfügen, ohne zusätzliche Schritte.
-
-#### **Voraussetzungen**
-
-1. **Handoff**: Muss auf allen Geräten aktiviert sein.
-2. **Geräte**: Unterstützte Macs (macOS Sierra oder höher) und iOS-Geräte (iOS 10 oder höher).
-3. **Identische Apple ID**: Alle Geräte müssen mit derselben Apple ID angemeldet sein.
-4. **Wi-Fi und Bluetooth**: Beides muss aktiviert sein, und die Geräte sollten nahe beieinander sein.
-
-## Häufig gestellte Fragen
-
-### Was ist die Zwischenablage-Historie auf dem Mac?
-
-Die Zwischenablage-Historie auf dem Mac ist eine Funktion, die es Ihnen ermöglicht, auf zuvor kopierte oder ausgeschnittene Elemente zuzugreifen. Diese Funktion ist sehr praktisch, wenn Sie mehrere Projekte wiederholt kopieren und einfügen müssen, und spart Zeit und Mühe.
-
-### Kann ich auf anderen Apple-Geräten auf die Zwischenablage-Historie zugreifen?
-
-Sie können nicht auf die Zwischenablage-Historie auf anderen Apple-Geräten zugreifen. Wenn Sie jedoch mehrere Apple-Geräte haben, können Sie die Universal-Zwischenablage verwenden, um zwischen den Geräten Elemente zu kopieren und einzufügen. Stellen Sie sicher, dass Ihre Geräte mit demselben iCloud-Konto angemeldet sind und Wi-Fi und Bluetooth aktiviert sind.
-
-### Gibt es eine Möglichkeit, gelöschte Elemente aus der Zwischenablage-Historie wiederherzustellen?
-
-Nein, Sie können gelöschte Elemente aus der Zwischenablage-Historie auf dem Mac nicht wiederherstellen. Überprüfen Sie die Einträge sorgfältig, bevor Sie sie löschen, um versehentliche Löschungen wichtiger Inhalte zu vermeiden.
-
-### Kann ich die Tastenkombinationen für die Zwischenablage-Historie anpassen?
-
-Ja, Sie können die Tastenkombinationen in den Einstellungen anpassen.
+**Einmal alles kopieren und einsetzen, wo du es brauchst.** [CleanClip laden](/de/download.html)

@@ -13,23 +13,23 @@ function getDirArticles(relativePath, prefix) {
     .sort()
 }
 
-function getArticlesSidebar(title) {
+function getArticlesSidebar(title, path) {
   return [{
     title: title,
-    path: "/zh/articles/",
+    path: path,
     collapsable: false,
     children: [
+      'how-to-view-clipboard-history-on-mac',
+      'mac-clipboard-guide-faq-tips-tricks',
+      'best-clipboard-managers-mac-2024',
       'Why-not-all-clipboard-managers-support-Final-Cut-Pro-copies/',
       'clipboard-managers-a-must-have-for-every-mac-user',
       'clipboard-managers-an-underrated-utility',
       'why-you-need-clipboard-manager',
       'advanced-mac-clipboard-management-tips',
       'mac-clipboard-managers-top-6-review',
-      'best-clipboard-managers-mac-2024',
       'best-clipboard-managers-windows-mac-cleanclip',
-      'mac-clipboard-guide-faq-tips-tricks',
       'understanding-clipboard-on-mac-guide',
-      'how-to-view-clipboard-history-on-mac',
       'mac-clipboard-history-default-and-cleanclip',
       'macos-clipboard-history-tools',
       'cleanclip-clipboard-history-manager',
