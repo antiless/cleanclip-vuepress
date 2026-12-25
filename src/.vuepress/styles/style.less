@@ -33,6 +33,41 @@
         margin-top: 10px !important;
         padding-top: 10px !important;
     }
+    // Long button labels wrap instead of making the page wider than the screen.
+    .home .hero .actions,
+    .home .encourage {
+        .ant-btn {
+            max-width: 100%;
+            height: auto;
+            min-height: 3rem;
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+            white-space: normal;
+        }
+    }
+    .home .hero .actions {
+        box-sizing: border-box;
+        padding: 0 20px;
+
+        .ant-space,
+        .ant-space-item {
+            max-width: 100%;
+        }
+        .ant-space-item {
+            margin-right: 0 !important;
+        }
+    }
+    .home .encourage {
+        box-sizing: border-box;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    // A word wider than the screen breaks instead of overflowing.
+    .home h1,
+    .home h2,
+    .home p {
+        overflow-wrap: break-word;
+    }
     #main-title {
         font-size: 2rem !important;
     }
