@@ -402,3 +402,10 @@ a.sidebar-link {
     -ms-overflow-style: none;  /* IE and Edge */
     scrollbar-width: none;  /* Firefox */
 }
+
+// Keep the carousel arrows inside the page. The same rule in the scoped
+// component styles never reaches the arrows, which belong to a child component.
+.home .vue-horizontal .v-hl-btn.v-hl-btn-prev,
+.home .vue-horizontal .v-hl-btn.v-hl-btn-next {
+    transform: none;
+}
