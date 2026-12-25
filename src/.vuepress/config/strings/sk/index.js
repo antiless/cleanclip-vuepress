@@ -36,7 +36,7 @@ module.exports = {
   main_window_subtitle: "Ľahko prezerajte záznamy z aktuálneho aplikácie. Podpora neobmedzeného zoznamu obľúbených položiek, inteligentných filtrov. Pomocou filtrov sa ľahko zorientujete vo vašom obsahu",
   usecases: usecases,
   promotion: "Ponuka rovnakú zľavu ako pre vašich priateľov z <b>{0}</b> - <b>{1}% zľava</b>",
-  v3_entry_title: "CleanClip 3.0 už čoskoro",
+  v3_entry_title: "CleanClip 3.0 už čoskoro. Kúpte teraz, prechod je zadarmo",
   v3_entry_action: "Pozrieť nový web",
   promotion_code: "Kód zľavy: <b>{0}</b>",
   promotion_action: "Získať profesionálnu verziu",

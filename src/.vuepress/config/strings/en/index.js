@@ -36,7 +36,7 @@ module.exports = {
   main_window_subtitle: "A window pinned on screen has a powerful bookmark list and smart list",
   usecases: usecases,
   promotion: "Parity Purchasing Power for friends from <b> {0}</b> - <b>{1}% off</b> on certain lifetime plans.",
-  v3_entry_title: "CleanClip 3.0 is coming soon",
+  v3_entry_title: "CleanClip 3.0 is coming soon. Buy now, upgrade free",
   v3_entry_action: "See the new site",
   promotion_code: "Using code: <b>{0}</b>",
   promotion_action: "Get Pro Access",

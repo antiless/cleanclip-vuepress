@@ -36,7 +36,7 @@ module.exports = {
   main_window_subtitle: "Zeigen Sie mühelos die Kopien des aktuellen Anwendungsfensters an. Mit unbegrenzten Lesezeichen und intelligenten Listen. Bequemes Filtern von Inhalten.",
   usecases: usecases,
   promotion: "Sonderangebot für Freunde von <b>{0}</b> - <b>{1}% Rabatt</b>",
-  v3_entry_title: "CleanClip 3.0 kommt bald",
+  v3_entry_title: "CleanClip 3.0 kommt bald. Jetzt kaufen, gratis upgraden",
   v3_entry_action: "Zur neuen Website",
   promotion_code: "Gutscheincode: <b>{0}</b>",
   promotion_action: "Hol dir die Pro-Version",

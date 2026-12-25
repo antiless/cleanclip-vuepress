@@ -36,7 +36,7 @@ module.exports = {
   main_window_subtitle: "現在のアプリのコピー履歴を簡単に表示できます。無制限のブックマーク、スマートリストもサポート。コンテンツのフィルタリングが容易",
   usecases: usecases,
   promotion: "<b>{0}</b> からの友達に購入力平価優待 - <b>{1}% OFF</b>",
-  v3_entry_title: "CleanClip 3.0 近日登場",
+  v3_entry_title: "CleanClip 3.0 近日登場。今買えば無料でアップグレード",
   v3_entry_action: "新しいサイトを見る",
   promotion_code: "プロモーションコード: <b>{0}</b>",
   promotion_action: "プロ版を入手",

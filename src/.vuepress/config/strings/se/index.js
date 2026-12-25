@@ -36,7 +36,7 @@ module.exports = {
   main_window_subtitle: "Enkel visning av kopierade poster för nuvarande app. Stöd för obegränsade bokmärken och smarta listor. Enkel filtrering av innehåll",
   usecases: usecases,
   promotion: "Erbjuder vän från <b>{0}</b> ett prisvärt köpkraftserbjudande - <b>{1}% rabatt</b>",
-  v3_entry_title: "CleanClip 3.0 kommer snart",
+  v3_entry_title: "CleanClip 3.0 kommer snart. Köp nu, uppgradera gratis",
   v3_entry_action: "Se den nya webbplatsen",
   promotion_code: "Rabattkod: <b>{0}</b>",
   promotion_action: "Skaffa Pro-version",
