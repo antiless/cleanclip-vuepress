@@ -36,6 +36,8 @@ module.exports = {
   main_window_subtitle: "يمكنك عرض سجلات النسخ الحالية للتطبيق. بالإضافة إلى الدعم للعلامات التجارية اللانهائية وقوائم ذكية. من السهل تصفية المحتويات",
   usecases: usecases,
   promotion: "قدم خصمًا يساوي <b>{0}</b> لأصدقائك من <b>{1}% </b> - خصمًا عادلاً",
+  v3_entry_title: "CleanClip 3.0 قريبًا",
+  v3_entry_action: "شاهد الموقع الجديد",
   promotion_code: "كود الخصم: <b>{0}</b>",
   promotion_action: "الحصول على النسخة المحترفة",
   promotion_alternative_to_vote: 'الإصدار iOS متاح الآن · <em><b>خصم حصري 30% للمبكرين</b><span class="underline underline-5px background-image-tint-red"></span></em> · ترخيص واحد لـ Mac/iPhone/iPad (أماكن محدودة)',

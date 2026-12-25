@@ -1,16 +1,20 @@
 <template>
   <div class="theme-container" :class="pageClasses">
 
-    <Navbar v-if="shouldShowNavbar" />
+    <V3Entry v-if="shouldShowNavbar" />
 
-    <Sidebar :items="sidebarItems" v-if="shouldShowSidebar">
-      <template #top>
-        <slot name="sidebar-top" />
-      </template>
-      <template #bottom>
-        <slot name="sidebar-bottom" />
-      </template>
-    </Sidebar>
+    <div class="navbar-holder">
+      <Navbar v-if="shouldShowNavbar" />
+
+      <Sidebar :items="sidebarItems" v-if="shouldShowSidebar">
+        <template #top>
+          <slot name="sidebar-top" />
+        </template>
+        <template #bottom>
+          <slot name="sidebar-bottom" />
+        </template>
+      </Sidebar>
+    </div>
 
     <Home v-if="$page.frontmatter.home" />
 
@@ -34,6 +38,7 @@ import Navbar from '@theme/components/Navbar.vue';
 import Page from '@theme/components/Page.vue';
 import Sidebar from '@theme/components/Sidebar.vue';
 import { resolveSidebarItems } from '../util';
+import V3Entry from '@theme/components/V3Entry.vue';
 import NewFooter from '../../components/NewFooter.vue';
 
 export default {
@@ -44,6 +49,7 @@ export default {
     Page,
     Sidebar,
     Navbar,
+    V3Entry,
     NewFooter
 },
 

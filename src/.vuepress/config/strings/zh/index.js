@@ -36,6 +36,8 @@ module.exports = {
   main_window_subtitle: "可轻松查看当前应用的复制记录。还支持无限制的收藏夹、智能列表。方便过滤内容",
   usecases: usecases,
   promotion: "为来自 <b>{0}</b> 的朋友提供购买力平价优惠 - <b>{1}% 优惠</b>",
+  v3_entry_title: "CleanClip 3.0 即将推出",
+  v3_entry_action: "看看新官网",
   promotion_code: "优惠代码: <b>{0}</b>",
   promotion_action: "获取专业版",
   sidebar: sidebar,

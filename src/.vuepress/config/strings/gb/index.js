@@ -36,6 +36,8 @@ module.exports = {
   main_window_subtitle: "Easily view copy records of the current app. Also supports unlimited collections, smart lists. Convenient content filtering",
   usecases: usecases,
   promotion: "Offer affordable purchase for friends from <b>{0}</b> - <b>{1}% off</b>",
+  v3_entry_title: "CleanClip 3.0 is coming soon",
+  v3_entry_action: "See the new site",
   promotion_code: "Promo Code: <b>{0}</b>",
   promotion_action: "Get Pro Version",
   promotion_alternative_to_vote: 'iOS version now available · <em><b>Exclusive 30% OFF for Early Birds</b><span class="underline underline-5px background-image-tint-red"></span></em> · One Licence for Mac/iPhone/iPad (Limited Spots)',

@@ -36,6 +36,8 @@ module.exports = {
   main_window_subtitle: "Enkel visning av kopierade poster för nuvarande app. Stöd för obegränsade bokmärken och smarta listor. Enkel filtrering av innehåll",
   usecases: usecases,
   promotion: "Erbjuder vän från <b>{0}</b> ett prisvärt köpkraftserbjudande - <b>{1}% rabatt</b>",
+  v3_entry_title: "CleanClip 3.0 kommer snart",
+  v3_entry_action: "Se den nya webbplatsen",
   promotion_code: "Rabattkod: <b>{0}</b>",
   promotion_action: "Skaffa Pro-version",
   promotion_alternative_to_vote: 'iOS-version nu tillgänglig · <em><b>Exklusivt 30% rabatt för tidiga användare</b><span class="underline underline-5px background-image-tint-red"></span></em> · En licens för Mac/iPhone/iPad (Begränsat antal)',

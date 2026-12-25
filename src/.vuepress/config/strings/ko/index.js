@@ -36,6 +36,8 @@ module.exports = {
   main_window_subtitle: "현재 애플리케이션의 복사 기록을 쉽게 볼 수 있습니다. 무제한 북마크, 스마트 리스트도 지원합니다. 콘텐츠 필터링이 편리합니다",
   usecases: usecases,
   promotion: "<b>{0}</b> 친구를 위한 구매력평정 혜택 - <b>{1}% 할인</b>",
+  v3_entry_title: "CleanClip 3.0 출시 예정",
+  v3_entry_action: "새 사이트 보기",
   promotion_code: "프로모션 코드: <b>{0}</b>",
   promotion_action: "프로버전 얻기",
   promotion_alternative_to_vote: 'iOS 버전 출시 중 · <em><b>얼리버드 전용 30% 할인</b><span class="underline underline-5px background-image-tint-red"></span></em> · 하나의 라이선스로 Mac/iPhone/iPad 지원（선착순）',
