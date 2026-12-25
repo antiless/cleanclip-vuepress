@@ -80,7 +80,7 @@ module.exports = (options, ctx) => ({
         }
         if (/^(articles|developer)\/./.test(rest)) {
           const dir = rest.split('/')[0] + '/'; const top = (groups[dir] || []).find(x => x.l === l)
-          ld.push(Object.assign({ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: f.description, inLanguage: l.lang, author: org, publisher: org, image: IMAGE, mainEntityOfPage: u }, f.updated ? { dateModified: f.updated } : {}))
+          ld.push(Object.assign({ '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: f.description, inLanguage: l.lang, author: org, publisher: org, image: f.images ? f.images.map(x => SITE + x) : IMAGE, mainEntityOfPage: u }, f.updated ? { dateModified: f.updated } : {}))
           ld.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['CleanClip', url(l.base)], ...(top ? [[top.p.title || dir, url(top.p.path)]] : []), [p.title, u]].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) })
           const q = f.updated ? faq(html) : []; if (q.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: q })
         }

@@ -4,6 +4,7 @@ discuss: false
 metaTitle: "Best Clipboard Managers for Mac, Compared"
 description: "Spotlight, Maccy, Raycast, Alfred, Paste, PastePal and CleanClip: what each one is good at, what it costs, and which to pick. Prices checked in December 2026."
 updated: '2026-12-25'
+images: ["/demo/shots/spotlight.en.webp", "/demo/shots/open.en.webp"]
 ---
 
 # The best clipboard managers for Mac
@@ -36,6 +37,8 @@ We make CleanClip, so read this with that in mind. Prices and features come from
 
 Press <kbd>⌘</kbd><kbd>Space</kbd>, then <kbd>⌘</kbd><kbd>4</kbd>. It is part of macOS 26 and later, so there is nothing to install. It keeps items for 7 days at most, and it copies the item back rather than pasting it for you. [How to turn it on](/gb/articles/how-to-view-clipboard-history-on-mac.html).
 
+<CcDemo name="spotlight" lang="en" alt="Clipboard history in Spotlight on macOS 26, opened with Command-Space and Command-4" />
+
 ## Maccy
 
 Open source under the MIT license. It opens a plain list, you type, you press Return. It has pins but no lists, and it stays on one Mac. If that is all you need, it is hard to beat. [CleanClip vs Maccy](/pages/a-feature-rich-alternative-to-maccy.html).
@@ -60,6 +63,8 @@ Works on Mac, iPhone, iPad and Vision Pro, with more than 75 text conversions, a
 
 It opens next to your cursor and pastes when you press a number, so your hands stay on the keyboard. Copy several things and paste them one after another into a form. Things you reuse go in lists, and your history syncs to iPhone and iPad through your own iCloud. You pay once. [Try it for free](/gb/download.html).
 
+<CcDemo name="open" lang="en" alt="CleanClip opens next to the cursor and pastes the item you pick by number" note="Shown: CleanClip 3.0, coming soon" />
+
 ## How to choose
 
 1. **How far back do you need to go?** A week is fine for some people. Others need last month’s command.
@@ -71,14 +76,23 @@ It opens next to your cursor and pastes when you press a number, so your hands s
 ## FAQ
 
 ### Does Mac have a built-in clipboard manager?
+
 Since macOS 26 there is a history in Spotlight, kept for up to 7 days. Earlier versions only hold the last thing you copied.
 
 ### Are clipboard managers safe?
+
 They see everything you copy, so it matters where that goes. Prefer apps that keep it on your device or in your own iCloud, skip passwords marked as hidden, and let you exclude apps. CleanClip does all three. [Every address it connects to](/gb/docs/network-endpoints.html).
 
 ### Is there a free clipboard manager for Mac?
+
 Yes. Spotlight and Maccy are free, Raycast has a free plan, and the Mac version of CleanClip from this site has a free version too.
 
 ---
 
 **Copy everything once. Paste it where you need it.** [Download CleanClip](/gb/download.html)
+
+**Read next**
+
+- [How to view clipboard history on Mac](/gb/articles/how-to-view-clipboard-history-on-mac.html)
+- [How to copy and paste multiple items on Mac](/gb/articles/copy-and-paste-multiple-items-on-mac.html)
+- [Universal Clipboard not working between Mac and iPhone](/gb/articles/universal-clipboard-not-working.html)

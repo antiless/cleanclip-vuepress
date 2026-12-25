@@ -4,6 +4,7 @@ discuss: false
 metaTitle: "맥 클립보드 앱 추천, 7가지 비교"
 description: "Spotlight, Maccy, Raycast, Alfred, Paste, PastePal, CleanClip이 각각 무엇을 잘하고 얼마인지, 어떤 것을 고르면 되는지 정리했습니다. 2026년 12월 가격 기준."
 updated: '2026-12-25'
+images: ["/demo/shots/spotlight.ko.webp", "/demo/shots/open.ko.webp"]
 ---
 
 # 맥 클립보드 앱, 무엇이 좋을까요?
@@ -36,6 +37,8 @@ CleanClip은 저희가 만든 앱이니 참고해서 읽어 주세요. 가격과
 
 <kbd>⌘</kbd><kbd>스페이스</kbd>를 누른 뒤 <kbd>⌘</kbd><kbd>4</kbd>. macOS 26 이상에 들어 있어 설치할 것이 없습니다. 최대 7일까지 보관하고, 바로 붙여넣지는 않고 다시 복사해 줍니다. [켜는 방법](/ko/articles/how-to-view-clipboard-history-on-mac.html).
 
+<CcDemo name="spotlight" lang="ko" alt="macOS 26 Spotlight의 클립보드 기록: ⌘ Space 다음에 ⌘ 4" />
+
 ## Maccy
 
 MIT 라이선스의 오픈 소스 앱입니다. 단순한 목록이 열리고, 입력하고, Return을 누르면 됩니다. 고정은 되지만 목록 분류는 없고, 맥 한 대에서만 씁니다. 그것으로 충분하다면 아주 좋은 선택입니다. [CleanClip과 비교](/pages/a-feature-rich-alternative-to-maccy.html).
@@ -60,6 +63,8 @@ Mac, iPhone, iPad, Vision Pro를 지원하고 텍스트 변환 75가지 이상, 
 
 커서 옆에 열리고 숫자만 누르면 붙여넣으므로 손이 키보드를 떠나지 않습니다. 여러 개를 복사해 두고 양식에 차례로 붙여넣을 수 있습니다. 자주 쓰는 것은 목록에 넣고, 기록은 본인의 iCloud로 iPhone, iPad와 동기화됩니다. 한 번만 결제합니다. [무료로 써 보기](/ko/download.html).
 
+<CcDemo name="open" lang="ko" alt="CleanClip이 커서 옆에 열리고 숫자 키로 바로 붙여넣는 화면" note="화면은 곧 나올 CleanClip 3.0입니다" />
+
 ## 고르는 방법
 
 1. **얼마나 예전 것까지 찾나요?** 일주일이면 충분한 분도, 지난달 명령어가 필요한 분도 있습니다.
@@ -71,14 +76,23 @@ Mac, iPhone, iPad, Vision Pro를 지원하고 텍스트 변환 75가지 이상, 
 ## 자주 묻는 질문
 
 ### 맥에 기본 클립보드 관리 기능이 있나요?
+
 macOS 26부터 Spotlight에 최대 7일의 기록이 있습니다. 그 이전 버전은 마지막으로 복사한 하나만 기억합니다.
 
 ### 클립보드 앱은 안전한가요?
+
 복사한 것을 모두 볼 수 있으므로 어디에 저장되는지가 중요합니다. 기기나 본인의 iCloud에만 저장하고, 숨김 표시된 비밀번호를 건너뛰고, 앱을 제외할 수 있는 것을 고르세요. CleanClip은 세 가지를 모두 갖추었습니다. [CleanClip이 연결하는 주소(영어)](/ko/docs/network-endpoints.html).
 
 ### 무료 클립보드 앱도 있나요?
+
 있습니다. Spotlight와 Maccy는 무료이고 Raycast에는 무료 플랜이 있습니다. 이 사이트의 CleanClip Mac 버전에도 무료 버전이 있습니다.
 
 ---
 
 **한꺼번에 복사하고, 필요할 때 바로 붙여넣으세요.** [CleanClip 다운로드](/ko/download.html)
+
+**이어서 읽기**
+
+- [맥북에서 클립보드 히스토리 보는 법](/ko/articles/how-to-view-clipboard-history-on-mac.html)
+- [맥에서 여러 개 복사하고 순서대로 붙여넣는 법](/ko/articles/copy-and-paste-multiple-items-on-mac.html)
+- [아이폰과 맥 클립보드 공유가 안 될 때](/ko/articles/universal-clipboard-not-working.html)

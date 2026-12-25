@@ -4,6 +4,7 @@ discuss: false
 metaTitle: "Macのクリップボード管理アプリ比較、おすすめ7選"
 description: "Spotlight、Maccy、Raycast、Alfred、Paste、PastePal、CleanClipの得意なこと、価格、選び方をまとめました。価格は2026年12月に確認しています。"
 updated: '2026-12-25'
+images: ["/demo/shots/spotlight.ja.webp", "/demo/shots/open.ja.webp"]
 ---
 
 # Macのクリップボード管理アプリはどれがいい？
@@ -36,6 +37,8 @@ CleanClipは当社の製品です。その点をふまえてお読みくださ�
 
 <kbd>⌘</kbd><kbd>スペース</kbd>に続けて<kbd>⌘</kbd><kbd>4</kbd>。macOS 26以降に標準で入っています。保存は最長7日間で、貼り付けまではせず、もう一度コピーし直す形です。[オンにする方法](/jp/articles/how-to-view-clipboard-history-on-mac.html)。
 
+<CcDemo name="spotlight" lang="ja" alt="macOS 26のSpotlightに表示したクリップボード履歴（⌘ スペース、続けて⌘ 4）" />
+
 ## Maccy
 
 MITライセンスのオープンソースです。シンプルな一覧が開き、入力してReturnを押すだけ。ピン留めはできますがリストはなく、1台のMacの中だけで使います。それで足りるなら、とても良い選択です。[CleanClipとの比較](/pages/a-feature-rich-alternative-to-maccy.html)。
@@ -60,6 +63,8 @@ Mac、iPhone、iPad、Vision Proに対応し、75種類以上のテキスト変�
 
 カーソルのそばに開き、数字を押すだけで貼り付けられるので、手はキーボードに置いたまま。いくつもコピーしておいて、フォームに順番に貼り付けることもできます。よく使うものはリストにまとめ、履歴は自分のiCloudでiPhoneやiPadと同期します。買い切りです。[無料で試す](/jp/download.html)。
 
+<CcDemo name="open" lang="ja" alt="CleanClipがカーソルの横に開き、数字キーで貼り付ける" note="画面は近日公開のCleanClip 3.0" />
+
 ## 選び方
 
 1. **どのくらい前のものを探しますか？** 1週間で足りる人も、先月のコマンドが必要な人もいます。
@@ -71,14 +76,23 @@ Mac、iPhone、iPad、Vision Proに対応し、75種類以上のテキスト変�
 ## よくある質問
 
 ### Macに標準のクリップボード管理機能はありますか？
+
 macOS 26から、Spotlightに最長7日間の履歴が付きました。それより前のmacOSは、最後にコピーした1つだけを覚えています。
 
 ### 管理アプリは安全ですか？
+
 コピーしたものすべてを見られるので、保存先が大切です。デバイスか自分のiCloudだけに保存し、「隠す」印の付いたパスワードを記録せず、アプリを除外できるものを選んでください。CleanClipは3つとも満たしています。[CleanClipの通信先一覧（英語）](/jp/docs/network-endpoints.html)。
 
 ### 無料で使えるものはありますか？
+
 あります。SpotlightとMaccyは無料、Raycastには無料プランがあります。このサイトのCleanClip Mac版にも無料版があります。
 
 ---
 
 **まとめてコピー。使うときに、すぐ貼り付け。** [CleanClipをダウンロード](/jp/download.html)
+
+**あわせて読む**
+
+- [Macでクリップボードの履歴を見る方法](/jp/articles/how-to-view-clipboard-history-on-mac.html)
+- [Macで複数コピーして順番に貼り付ける方法](/jp/articles/copy-and-paste-multiple-items-on-mac.html)
+- [MacとiPhoneでクリップボードが共有できないとき](/jp/articles/universal-clipboard-not-working.html)

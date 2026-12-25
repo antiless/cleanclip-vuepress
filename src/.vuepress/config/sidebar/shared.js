@@ -13,13 +13,17 @@ function getDirArticles(relativePath, prefix) {
     .sort()
 }
 
-function getArticlesSidebar(title, path) {
+function getArticlesSidebar(title, base) {
   return [{
     title: title,
-    path: path,
+    path: base,
     collapsable: false,
     children: [
       'how-to-view-clipboard-history-on-mac',
+      'copy-and-paste-multiple-items-on-mac',
+      'mac-paste-without-formatting',
+      'universal-clipboard-not-working',
+      'iphone-clipboard-history',
       'mac-clipboard-guide-faq-tips-tricks',
       'best-clipboard-managers-mac-2024',
       'Why-not-all-clipboard-managers-support-Final-Cut-Pro-copies/',
@@ -39,7 +43,7 @@ function getArticlesSidebar(title, path) {
       'mac-productivity-apps-top-8',
       '10-best-mac-productivity-apps-to-supercharge-your-workflow-2024',
       'macos-essential-menu-bar-and-background-apps'
-    ]
+    ].filter(name => name.endsWith('/') || fs.existsSync(path.resolve(__dirname, '../../..' + base + name + '.md'))) // 有的语言没有新文章
   }]
 }
 
